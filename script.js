@@ -30,4 +30,9 @@ if ('IntersectionObserver' in window) {
   }), { rootMargin: '-25% 0px -65% 0px' });
   sections.forEach(section => sectionObserver.observe(section));
 }
-document.getElementById('year').textContent = new Date().getFullYear();
+const year = document.getElementById('year');
+if (year) year.textContent = new Date().getFullYear();
+const currentPage = document.body.dataset.page;
+document.querySelectorAll('.nav-links a[data-page]').forEach(link => {
+  if (link.dataset.page === currentPage) link.setAttribute('aria-current', 'page');
+});
