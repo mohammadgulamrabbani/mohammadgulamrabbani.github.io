@@ -80,3 +80,60 @@ footer{border-top:1px solid rgba(255,255,255,.08)}
 @media(max-width:900px){.hero{min-height:650px}.hero-inner{padding:95px 0 110px}.hero-aside{min-height:360px}.section{padding:95px 0}.interest-row{grid-template-columns:52px 220px 1fr 32px}}
 @media(max-width:680px){body{background-size:8px 8px}.hero{min-height:0}.hero-inner{padding:76px 0 96px}.hero-aside{min-height:285px}.orbit-stage{width:275px}.core{width:120px;height:120px}.section{padding:78px 0}.section-heading{margin-bottom:36px}.interest-row{grid-template-columns:32px 1fr 30px;padding:21px 0}.interest-row:hover{padding-left:8px;padding-right:8px}.work-card{padding:25px;min-height:275px}.work-card.featured{min-height:305px}.page-hero{padding:85px 0 90px}.page-title{font-size:clamp(54px,13vw,76px)}.contact-tile{min-height:235px;padding:27px}.contact-tile h2{font-size:38px}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+
+
+/* Swiss Engineering Portfolio — precision-led visual system */
+:root{--paper:#f5f5f1;--paper2:#ecece7;--ink:#17191d;--muted:#6e7177;--line:#d4d5d0;--blue:#244ed8;--night:#17191d;--night2:#22252b;--ease:cubic-bezier(.2,.7,.2,1)}
+body{background:var(--paper);background-image:none;color:var(--ink)}
+.topline{height:4px;background:var(--blue)}
+.site-header{background:rgba(245,245,241,.94);border-bottom:1px solid var(--line);box-shadow:none}
+.identity img{border-radius:50%;box-shadow:none}
+.nav-links a{font-size:11px;color:#686b70}.nav-links a:hover,.nav-links a[aria-current=page]{color:var(--blue)}
+.hero{min-height:650px;background:var(--paper);color:var(--ink);border-bottom:1px solid var(--line)}
+.hero:before{content:'MGR';position:absolute;right:-.035em;bottom:-.31em;font:800 clamp(260px,42vw,620px)/.8 'Manrope',sans-serif;letter-spacing:-.12em;color:rgba(23,25,29,.035);pointer-events:none}
+.hero:after{display:none}
+.hero-inner{grid-template-columns:1.15fr .85fr;gap:8%;padding:110px 0 125px}
+.eyebrow{color:var(--blue);font-size:9px;letter-spacing:.12em}
+h1{font:700 clamp(58px,7.6vw,108px)/.91 'Manrope',sans-serif;letter-spacing:-.095em}
+h1 em{color:var(--blue);background:none}
+.hero-lede{font-size:16px;color:#62666d;max-width:560px}
+.button{border-radius:0;background:var(--ink);box-shadow:none}.button:hover{background:var(--blue)}
+.button.outline{background:transparent;color:var(--ink);border:1px solid #bfc1bd}.button.outline:hover{background:#e8edff;border-color:var(--blue);color:var(--blue)}
+.hero-aside{min-height:0;display:flex;align-items:center}
+.hero-index{width:100%;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.hero-index-head{display:flex;justify-content:space-between;padding:13px 0;font:9px 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.hero-index-row{display:grid;grid-template-columns:40px 1fr auto;align-items:center;gap:12px;padding:20px 0;border-top:1px solid var(--line)}
+.hero-index-row b{font:500 10px 'DM Mono',monospace;color:var(--blue)}
+.hero-index-row strong{font:600 15px 'Manrope',sans-serif;letter-spacing:-.035em}
+.hero-index-row span{font:9px 'DM Mono',monospace;color:#888b90;text-transform:uppercase}
+.hero-index-foot{padding:17px 0;font-size:11px;line-height:1.7;color:var(--muted);max-width:360px}
+.hero-bottom{border-top:1px solid var(--line);padding-top:12px;color:#74777d}
+.section{background:var(--paper);padding:112px 0;border-color:var(--line)}
+.section:nth-of-type(even){background:var(--paper2)}
+.section-heading{grid-template-columns:110px 1fr 300px}
+.section-title{font-weight:700;letter-spacing:-.075em}
+.interest-list{border-top-color:var(--ink)}
+.interest-row{grid-template-columns:65px minmax(200px,260px) 1fr 30px;padding:25px 0}
+.interest-row:hover{background:rgba(255,255,255,.6);padding-left:12px;padding-right:12px}
+.interest-row h3{font-weight:650}.interest-symbol{border:0}
+.work-grid{gap:1px;background:var(--line);border:1px solid var(--line)}
+.work-card{background:var(--paper);border:0;border-radius:0;box-shadow:none;min-height:300px;padding:29px}
+.work-card:hover{background:#fff;transform:none}
+.work-card.featured{background:var(--night);border:0;border-radius:0;box-shadow:none}
+.work-card.featured:hover{background:#20242b}
+.work-card:after{display:none}
+.work-card h3{font-weight:700}.work-card p{color:#70747b}
+.work-tags span{border-radius:0;background:transparent}
+.stack-pills span{border-radius:0;background:transparent}
+.page-hero{background:var(--night);background-image:none;padding:105px 0 112px}
+.page-hero:after{content:attr(data-index);border:0;box-shadow:none;font:800 clamp(220px,32vw,430px)/.8 'Manrope',sans-serif;letter-spacing:-.12em;color:rgba(255,255,255,.035)}
+.page-title{font-weight:700;letter-spacing:-.09em}
+.page-title em{background:none;color:#9eafff}
+.contact-section{background:var(--blue);background-image:none}
+.contact-tile{background:var(--paper);border:0;border-radius:0;box-shadow:none}
+.contact-tile:hover{background:#fff;transform:none}
+.contact-tile h2{font-weight:700}
+footer{background:var(--night);border-top:0}
+.reveal{transform:translateY(14px);transition:opacity .65s var(--ease),transform .65s var(--ease)}
+@media(max-width:900px){.hero-inner{grid-template-columns:1fr .85fr;gap:35px}.section-heading{grid-template-columns:80px 1fr}.section-summary{grid-column:2}.interest-row{grid-template-columns:45px 190px 1fr 25px}}
+@media(max-width:680px){.hero-inner{grid-template-columns:1fr;padding:78px 0 95px;gap:55px}.hero:before{font-size:65vw;right:-.08em;bottom:-.12em}.hero-aside{min-height:0}.hero-index-row{padding:16px 0}.hero-bottom{font-size:8px;gap:15px;line-height:1.6}.section{padding:76px 0}.section-heading{display:block}.interest-row{grid-template-columns:32px 1fr 25px}.interest-row p{grid-column:2/4;grid-row:2}.work-grid{grid-template-columns:1fr}.work-card.featured{grid-column:auto}.work-card{padding:23px}.page-hero{padding:78px 0 84px}}
